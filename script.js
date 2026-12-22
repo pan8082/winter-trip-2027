@@ -32,10 +32,19 @@ const days = [
     timeline: [
       {
         type: "transport",
-        summary: "東京 → 新潟（新幹線とき313號）",
-        duration: "2小時1分（333.9km，直達無需轉乘）",
-        cost: "¥10,980／人（多、媽媽、阿姨）",
-        boarding: "東京駅23番線 09:28發",
+        summary: "入谷駅 → 上野駅（東京メトロ日比谷線）",
+        duration: "約2分鐘",
+        cost: "¥178／人（IC卡價）",
+        boarding: "入谷駅 07:00發",
+        alighting: "上野駅 07:02著",
+      },
+      { type: "hop", text: "於上野駅轉乘至新幹線月台" },
+      {
+        type: "transport",
+        summary: "上野 → 新潟（新幹線とき313號）",
+        duration: "1小時55分（330.3km，直達無需轉乘）",
+        cost: "¥10,770／人（指定席，多、媽媽、阿姨）",
+        boarding: "上野駅19番線 09:34發",
         alighting: "新潟駅13番線 11:29著",
       },
       { type: "hop", text: "步行約5分鐘內（駅前住宿）" },
@@ -539,9 +548,9 @@ const transportServices = [
 const budget = {
   items: [
     {
-      name: "交通・新幹線（東京→新潟，とき313）",
-      total: 32940,
-      perPerson: 10980,
+      name: "交通・新幹線（上野→新潟，とき313）",
+      total: 32310,
+      perPerson: 10770,
       people: ["多", "媽媽", "阿姨"],
       paid: null,
       paidBy: null,
@@ -706,7 +715,7 @@ const todos = [
   {
     name: "多",
     items: [
-      "訂新幹線 09:28 とき313（11/20開放訂票）",
+      "訂新幹線 上野 09:34 とき313（11/20開放訂票）",
       "查買二手滑雪裝備的地方",
       '<a href="https://www.uonuma-no-sato.jp/cyozouko-kengaku/" target="_blank" rel="noopener">雪中貯蔵庫見学ツアー（11/30後可訂）</a>',
       '<a href="https://www.inawashiro-ski.com/lift/rental/" target="_blank" rel="noopener">訂滑雪裝備</a>',
